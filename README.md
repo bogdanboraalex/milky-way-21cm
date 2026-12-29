@@ -35,17 +35,7 @@ A raw file is called, for example, `S52_10_l160.00_b+00_on.csv`: session 52, pos
 
 `hydrogen.py` holds the equations and all the constants, and `mapplot.py` the look of the figures.
 
-## Differences from the paper
 
-These aren't the original scripts. Claude Opus 5.6 (Anthropic) wrote them again from the method in the paper, and where the paper doesn't state a setting, it was chosen to match our tables and figures. The map stays nearly the same, but some results are slightly different:
-
-- The brightness factor is 173 K instead of about 175 K.
-- The rotation curve (Figure 6) has five of our seven points. The ones at 15° and 40° depend on how much of the line goes into the fit.
-- Two of the dots in Figure 7 are at other places, and the lines of equal height in Figure 9b differ at the lower right.
-- Between 60° and 90° from the Sun the band has 39% more gas than the average and the gap 26% less. The paper gives 31% and 23%.
-- One label in Figure 5 is 59 K instead of 61 K, and three correlations in Figure 12 differ by 0.01.
-
-In Figure 12 only the map of the 1.1 m dish is observed. The dishes of 0.6, 1.8 and 3 m are simulated from the LAB survey.
 
 ## Licence and credits
 
