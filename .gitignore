@@ -1,0 +1,10 @@
+# made again by scripts/run_all.py
+/results/
+__pycache__/
+
+# not part of the repository
+/*.docx
+/photos/
+~$*
+.DS_Store
+.claude/
